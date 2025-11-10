@@ -180,6 +180,7 @@ if generate_button:
             2. Detailed day-by-day itinerary for {days} days
             3. Complete budget breakdown within the ${budget} limit
             4. Accommodation recommendations
+            
             5. Transportation options
             6. Weather considerations and packing suggestions
             """
