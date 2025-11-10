@@ -1,0 +1,6 @@
+streamlit
+openai
+agents-sdk
+python-dotenv
+pydantic
+asyncio
